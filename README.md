@@ -4,8 +4,7 @@
 Repo này thực hành **Basic Authentication** và **Cookie Authentication** trong Node.js.  
 Gồm 2 phần:
 1. `basic_auth.js` – xác thực bằng **Authorization Header** (Basic Auth).
-2. `cookie_auth.js` – đăng nhập, sinh cookie, lưu cookie vào MongoDB.
-
+2. `cookie_auth.js` 
 ---
 
 ## Cài đặt & Chạy
@@ -22,7 +21,7 @@ Không kèm header → nhận:
 
 401 Authentication required.
 Ảnh test:
-(public/results/1a_Authentication required.png)
+![Authentication Required](./public/results/1a_Authentication%20required.png)
 
 Có header Authorization:
 
@@ -35,7 +34,7 @@ Kết quả:
 You have accessed a protected resource 🎉
 
 Ảnh test:
-(public/results/1a_header Authorization.png)
+![Header Authorization](./public/results/1a_header%20Authorization.png)
 
 # 1b. Cookie Auth
 Login
@@ -56,7 +55,8 @@ Kết quả:
 
 Postman nhận cookie auth_cookie_token.
 
-Ảnh test: 1b_login.png
+Ảnh test: 
+![Login](./public/results/1b_login.png)
 
 Profile
 
@@ -67,4 +67,6 @@ Nếu cookie hợp lệ → trả về thông tin user:
 Welcome user 1, your cookie is valid.
 Nếu cookie không hợp lệ/hết hạn → 401 Unauthorized.
 
-Ảnh test: 1b_profile.png
+Ảnh test:
+ ![Profile](./public/results/1b_profile.png)
+ ![Cookie](./public/results/1b_cookie.png)
